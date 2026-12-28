@@ -1,0 +1,24 @@
+{
+  "display_name": "barejs",
+  "language": "TS",
+  "type": "experimental",
+  "mode": "standard",
+  "completeness": {
+    "routing": true,
+    "middleware": true,
+    "request": true,
+    "response": true
+  },
+  "engine": "bun",
+  "description": "gRPC server of BareJS (barejs/grpc) on Bun: BenchmarkService/GetSum over h2c on 8080 and HTTP/2 over TLS on 8443, with messages declared through its proto API.",
+  "repo": "https://github.com/xarhang/bareJS",
+  "website": "https://xarhang.github.io/bareJS/",
+  "enabled": true,
+  "tests": [
+    "unary-grpc",
+    "unary-grpc-tls"
+  ],
+  "maintainers": [
+    "xarhang"
+  ]
+}
